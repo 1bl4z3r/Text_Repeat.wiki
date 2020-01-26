@@ -1,6 +1,6 @@
-# TEXT_REPEAT
+# Welcome to the Text_Repeat wiki!
 
-Welcome to the Text_Repeat wiki!
+![Icon](https://github.com/1bl4z3r/Text_Repeat/blob/master/tr1.ico) ![Python](https://www.python.org/static/community_logos/python-powered-w-70x28.png)
 
 ## Why do I need this?
 
