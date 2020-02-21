@@ -92,3 +92,7 @@ In the directory where you have downloaded `Runner.sh` and all the files from Te
  - If Python v3.x is not found/ installed: `Python3 is not Found`
  - If Pip3 is not found/ installed: `Pip3 is not Found`
  - If Text_Repeat.py is not found: `<Your Username> did something wrong`
+
+***
+
+**_It looks like I have Ctrl+C and Ctrl+V the whole of README.md, but I really don't know to write a wiki_**
